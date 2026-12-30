@@ -1,0 +1,9 @@
+# Derleme ciktilari / Build output
+karate
+*.exe
+*.o
+*.out
+
+# Editor
+.vscode/
+.idea/
